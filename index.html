@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Employee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-container">
+  <form action="" id="employee-form">
+      <div class="form-container">
+        <h1 class="heading">Add New Employee</h1>
+
+        <div class="form-group">
+          <input type="text" id="name" required>
+          <label for="name">Enter Name</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text" id="tittle" required>
+          <label for="Position">Position</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text" id="email" required>
+          <label for="email">Enter Email</label>
+        </div>
+
+        <button type="submit" class="btn" id="submit-btn">Submit</button>
+      </div>
+    </form>
+
+    <div class="cards-container">
+      <div id="employee-list" class="employee-list">
+        <!-- Cards will appear here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
